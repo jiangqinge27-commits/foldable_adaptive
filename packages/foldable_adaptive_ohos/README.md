@@ -1,5 +1,7 @@
 # foldable_adaptive_ohos
 
+[中文](README.zh.md)
+
 The opt-in HarmonyOS implementation of `foldable_adaptive` for OpenHarmony
 Flutter. HarmonyOS applications add both the app-facing package and this
 package because it is not endorsed for non-HarmonyOS builds.

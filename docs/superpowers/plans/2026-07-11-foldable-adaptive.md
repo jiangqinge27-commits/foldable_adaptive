@@ -1,5 +1,7 @@
 # Foldable Adaptive Federated Plugin Implementation Plan
 
+[中文](2026-07-11-foldable-adaptive.zh.md)
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Deliver a tested version 0.1.0 federated Flutter plugin with responsive fallback layouts, truthful Android and HarmonyOS fold data, reusable widgets, and a representative example.

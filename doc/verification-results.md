@@ -1,5 +1,7 @@
 # Verification results
 
+[中文](verification-results.zh.md)
+
 Results captured on 2026-07-12 in the local macOS development environment.
 
 ## Automated verification

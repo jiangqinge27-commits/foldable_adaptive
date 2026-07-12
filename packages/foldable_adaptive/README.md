@@ -1,5 +1,7 @@
 # foldable_adaptive
 
+[中文](README.zh.md)
+
 The app-facing Flutter package for window-responsive and fold-aware layouts.
 It combines trustworthy platform facts with adaptive widgets and degrades to
 Flutter display features when a native implementation is unavailable.

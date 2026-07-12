@@ -1,5 +1,7 @@
 # foldable_adaptive
 
+[中文](README.zh.md)
+
 A federated Flutter plugin that adds foldable device facts to ordinary
 window-responsive layouts. It reports truthful hinge and posture information on
 Android (Jetpack WindowManager) and HarmonyOS, and falls back gracefully on

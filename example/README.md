@@ -1,5 +1,7 @@
 # foldable_adaptive example
 
+[中文](README.zh.md)
+
 A runnable gallery for the `foldable_adaptive` package. It demonstrates
 primary/detail regions, responsive grids, auxiliary panels, constrained
 content, live foldable facts, and a custom layout policy.

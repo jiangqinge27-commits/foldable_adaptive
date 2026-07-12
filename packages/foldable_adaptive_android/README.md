@@ -1,5 +1,7 @@
 # foldable_adaptive_android
 
+[中文](README.zh.md)
+
 The endorsed Android implementation of `foldable_adaptive`. Applications
 normally depend on the app-facing package instead of this package directly.
 
