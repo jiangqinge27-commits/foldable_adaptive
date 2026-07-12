@@ -1,0 +1,27 @@
+name: foldable_adaptive_android
+description: Android implementation of the foldable_adaptive federated plugin.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  foldable_adaptive_platform_interface:
+    path: ../foldable_adaptive_platform_interface
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    implements: foldable_adaptive
+    platforms:
+      android:
+        package: dev.foldable_adaptive.android
+        pluginClass: FoldableAdaptiveAndroidPlugin

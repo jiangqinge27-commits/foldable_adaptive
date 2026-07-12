@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "foldable_adaptive_ohos",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ]
+  }
+}

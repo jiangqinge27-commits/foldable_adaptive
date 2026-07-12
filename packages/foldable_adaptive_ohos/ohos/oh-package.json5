@@ -1,0 +1,11 @@
+{
+  "name": "foldable_adaptive_ohos",
+  "version": "0.1.0",
+  "description": "HarmonyOS implementation of the foldable_adaptive federated plugin.",
+  "main": "index.ets",
+  "author": "",
+  "license": "BSD-3-Clause",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:har/flutter.har"
+  }
+}

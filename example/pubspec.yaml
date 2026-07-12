@@ -1,0 +1,25 @@
+name: foldable_adaptive_example
+description: Demonstrates how to use the foldable_adaptive plugin.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  foldable_adaptive:
+    path: ../packages/foldable_adaptive
+  foldable_adaptive_ohos:
+    path: ../packages/foldable_adaptive_ohos
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
