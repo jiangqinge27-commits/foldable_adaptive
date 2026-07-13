@@ -1,6 +1,6 @@
 # foldable_adaptive_platform_interface
 
-[中文](README.zh.md)
+[中文](https://github.com/jiangqinge27-commits/foldable_adaptive/blob/develop/packages/foldable_adaptive_platform_interface/README.zh.md)
 
 The common contract for implementations of the `foldable_adaptive` federated
 Flutter plugin. Application code normally depends on `foldable_adaptive`

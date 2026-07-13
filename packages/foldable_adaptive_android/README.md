@@ -1,6 +1,6 @@
 # foldable_adaptive_android
 
-[中文](README.zh.md)
+[中文](https://github.com/jiangqinge27-commits/foldable_adaptive/blob/develop/packages/foldable_adaptive_android/README.zh.md)
 
 The endorsed Android implementation of `foldable_adaptive`. Applications
 normally depend on the app-facing package instead of this package directly.
