@@ -1,5 +1,7 @@
 # Migration from a project-specific foldable plugin
 
+[中文](migration-from-project-plugin.zh.md)
+
 This guide shows how to replace a custom `FoldablePlugin` or a
 Riverpod/Provider-based foldable integration with the standalone
 `foldable_adaptive` federated plugin.

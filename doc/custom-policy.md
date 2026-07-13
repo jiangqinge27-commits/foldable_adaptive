@@ -1,5 +1,7 @@
 # Writing a custom layout policy
 
+[中文](custom-policy.zh.md)
+
 `AdaptiveLayoutPolicy` is the extension point for changing how window size and
 foldable facts turn into layout geometry. Policies are pure functions: they take
 constraints, a snapshot, declared regions, and the active compact region, and

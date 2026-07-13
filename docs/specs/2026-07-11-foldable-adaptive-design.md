@@ -1,5 +1,7 @@
 # Foldable Adaptive Design Specification
 
+[中文](2026-07-11-foldable-adaptive-design.zh.md)
+
 ## Goal
 
 Build a reusable, federated Flutter plugin that makes ordinary window-responsive layouts available on every Flutter platform and adds truthful fold/hinge information on Android and HarmonyOS. The package must not depend on Material, Cupertino, GetX, Riverpod, Provider, or an application DI container.
