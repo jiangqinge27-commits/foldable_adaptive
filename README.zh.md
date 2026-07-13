@@ -25,6 +25,10 @@ foldable_adaptive/
 
 面向应用的包只默认附带 Android。HarmonyOS 使用者需要显式添加 `foldable_adaptive_ohos`。
 
+## 使用手册
+
+首次接入、组件选型、平台能力、测试与故障排查请参见[中文使用手册](doc/user-guide.zh.md)。
+
 ## 安装
 
 当前源码中的包未发布到 pub.dev。请使用本地路径依赖，并根据你的应用仓库调整路径。
