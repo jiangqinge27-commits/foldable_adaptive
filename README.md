@@ -1,5 +1,7 @@
 # foldable_adaptive local SDK
 
+[中文](README.zh.md)
+
 This branch contains only the runtime source required to use the
 `foldable_adaptive` federated Flutter plugin through a local path dependency.
 Development documentation, examples, tests, and verification tooling remain on
@@ -10,7 +12,7 @@ the `develop` branch.
 Clone this branch next to the consuming Flutter application:
 
 ```bash
-git clone --branch codex/publish-local-sdk \
+git clone --branch release/local-sdk \
   https://github.com/jiangqinge27-commits/foldable_adaptive.git
 ```
 
