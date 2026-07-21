@@ -1,7 +1,7 @@
 /// The common platform interface for the foldable_adaptive federated plugin.
 ///
 /// This library defines the native contract and method-channel codec shared by
-/// the Android and HarmonyOS implementations. All coordinates in the version-1
+/// the HarmonyOS implementation. All coordinates in the version-1
 /// channel payload are logical pixels relative to the current application
 /// window.
 library;

@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:foldable_adaptive_platform_interface/foldable_adaptive_platform_interface.dart';
 
+import '../model/fold_enums.dart';
 import '../model/foldable_snapshot.dart';
 import 'snapshot_merger.dart';
 
@@ -57,6 +58,23 @@ class FoldableController extends ChangeNotifier {
 
   /// Current merged snapshot for the controller's window.
   FoldableSnapshot get snapshot => _snapshot;
+
+  /// Whether the foldable device is currently in the expanded, large-screen
+  /// state.
+  ///
+  /// This is judged internally from the merged posture: it is `true` when the
+  /// device is on its large inner display, that is when the posture is
+  /// [FoldPosture.flat] (fully unfolded) or [FoldPosture.halfOpened]
+  /// (partially unfolded). It is `false` when the device is
+  /// [FoldPosture.folded] (using the small cover display), when the posture is
+  /// [FoldPosture.unknown], and on non-foldable devices.
+  ///
+  /// Listen to this [ChangeNotifier] to be notified whenever the value
+  /// changes; widgets should prefer [FoldableScope.isExpandedOf], which
+  /// rebuilds dependents automatically.
+  bool get isExpanded =>
+      _snapshot.posture == FoldPosture.flat ||
+      _snapshot.posture == FoldPosture.halfOpened;
 
   /// Whether the controller is currently subscribed to platform updates.
   bool get isListening => _isListening;

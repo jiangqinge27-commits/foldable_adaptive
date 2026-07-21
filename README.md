@@ -24,23 +24,16 @@ dependencies:
     path: ../foldable_adaptive/packages/foldable_adaptive
 ```
 
-Android support is included automatically. For OpenHarmony Flutter, also add:
-
-```yaml
-dependencies:
-  foldable_adaptive_ohos:
-    path: ../foldable_adaptive/packages/foldable_adaptive_ohos
-```
-
-Then run `flutter pub get` in the consuming application. The app-facing package
-retains relative dependencies on the sibling platform-interface and Android
-packages, so keep the `packages/` directory layout unchanged.
+Then run `flutter pub get` in the consuming application. HarmonyOS (OHOS)
+support is included automatically through the endorsed
+`foldable_adaptive_ohos` package; no extra dependency is needed. The app-facing
+package retains relative dependencies on the sibling platform-interface and
+OHOS packages, so keep the `packages/` directory layout unchanged.
 
 ## Included packages
 
 - `foldable_adaptive_platform_interface`
 - `foldable_adaptive`
-- `foldable_adaptive_android`
 - `foldable_adaptive_ohos`
 
 ## License

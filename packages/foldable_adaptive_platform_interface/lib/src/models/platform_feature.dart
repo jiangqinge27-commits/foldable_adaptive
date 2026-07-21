@@ -7,7 +7,7 @@ import 'platform_enums.dart';
 /// A single fold feature reported by the native platform.
 ///
 /// All bounds are in logical pixels relative to the current application window.
-/// The native implementation (Android or HarmonyOS) is responsible for this
+/// The native implementation (HarmonyOS) is responsible for this
 /// conversion before encoding the channel payload; Dart must not scale these
 /// values again.
 @immutable

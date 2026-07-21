@@ -7,7 +7,8 @@ import '../core/foldable_controller.dart';
 import '../model/foldable_snapshot.dart';
 
 /// Provides a [FoldableController] and exposes the current [FoldableSnapshot]
-/// to descendants via [FoldableScope.of].
+/// to descendants via [FoldableScope.of], along with the expanded
+/// large-screen state via [FoldableScope.isExpandedOf].
 ///
 /// The scope observes application lifecycle and [MediaQuery] changes. It owns
 /// and disposes only the controller it creates; an injected controller is
@@ -51,6 +52,36 @@ class FoldableScope extends StatefulWidget {
     final scope = context
         .dependOnInheritedWidgetOfExactType<_FoldableScopeInherited>();
     return scope?.notifier?.snapshot;
+  }
+
+  /// Returns whether the foldable device is currently in the expanded,
+  /// large-screen state for [context].
+  ///
+  /// The expanded state is judged internally from the merged posture: `true`
+  /// while the device is on its large inner display (fully or partially
+  /// unfolded), `false` while folded onto the small cover display, when the
+  /// posture is unknown, and on non-foldable devices.
+  ///
+  /// The calling widget registers a dependency on the scope, so it rebuilds
+  /// automatically when the expanded state changes. This is the recommended
+  /// way to refresh a local part of the UI when the device is folded or
+  /// unfolded.
+  ///
+  /// Throws a clear assertion error when there is no [FoldableScope] ancestor.
+  static bool isExpandedOf(BuildContext context) {
+    final scope = context
+        .dependOnInheritedWidgetOfExactType<_FoldableScopeInherited>();
+    assert(scope != null, 'No FoldableScope found in context');
+    return scope!.notifier!.isExpanded;
+  }
+
+  /// Returns whether the foldable device is currently in the expanded,
+  /// large-screen state for [context], or `null` if there is no
+  /// [FoldableScope] ancestor.
+  static bool? maybeIsExpandedOf(BuildContext context) {
+    final scope = context
+        .dependOnInheritedWidgetOfExactType<_FoldableScopeInherited>();
+    return scope?.notifier?.isExpanded;
   }
 
   @override

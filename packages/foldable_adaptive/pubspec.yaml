@@ -1,6 +1,6 @@
 name: foldable_adaptive
 description: A Flutter plugin for adaptive foldable device features.
-version: 0.1.0
+version: 0.2.0
 publish_to: none
 
 environment:
@@ -13,8 +13,8 @@ dependencies:
   meta: ^1.15.0
   foldable_adaptive_platform_interface:
     path: ../foldable_adaptive_platform_interface
-  foldable_adaptive_android:
-    path: ../foldable_adaptive_android
+  foldable_adaptive_ohos:
+    path: ../foldable_adaptive_ohos
 
 dev_dependencies:
   flutter_test:
@@ -24,5 +24,5 @@ dev_dependencies:
 flutter:
   plugin:
     platforms:
-      android:
-        default_package: foldable_adaptive_android
+      ohos:
+        default_package: foldable_adaptive_ohos
